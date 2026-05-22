@@ -1,0 +1,6 @@
+{
+  "name": "WPP Media Agency",
+  "description": "Professional, modern, and mobile-friendly website for WPP Media agency, showcasing services and generating client inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
